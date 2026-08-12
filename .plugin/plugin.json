@@ -1,0 +1,15 @@
+{
+  "name": "walkmyplan",
+  "version": "1.0.0",
+  "description": "Floor plans to walkable 3D. Describe a house in chat and the model designs and builds it, or upload a DWG / vector-PDF plan. Walls, doors, windows, rooms, furniture, pools - editable by conversation, shareable by link. 45 tools, keyless OAuth.",
+  "logo": "https://www.walkmyplan.com/branding/walkmyplan-icon-1024.png",
+  "homepage": "https://www.walkmyplan.com",
+  "repository": "https://github.com/yaniv-fink/walkmyplan-mcp",
+  "license": "MIT",
+  "author": {
+    "name": "WalkMyPlan",
+    "email": "support@walkmyplan.com",
+    "url": "https://www.walkmyplan.com"
+  },
+  "keywords": ["floor-plan", "3d", "home-design", "architecture", "dwg", "pdf", "blueprint", "interior-design", "mcp", "claude", "cursor"]
+}

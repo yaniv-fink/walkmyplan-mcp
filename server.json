@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.walkmyplan/walkmyplan",
+  "title": "WalkMyPlan",
+  "description": "Describe a house or upload a DWG/vector-PDF plan and get a walkable, editable 3D model.",
+  "version": "3.0.0",
+  "websiteUrl": "https://www.walkmyplan.com",
+  "repository": {
+    "url": "https://github.com/yaniv-fink/walkmyplan-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.walkmyplan.com/mcp"
+    }
+  ]
+}
