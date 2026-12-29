@@ -84,10 +84,14 @@ Read operations are read-only; every edit is journaled and undoable.
 
 ## How it works / data ownership
 
-WalkMyPlan does **not** wrap or resell a third-party API. Plans are created by the user, stored
-in the user's own account, and stay private unless the user shares them. Uploaded drawings are
-converted deterministically to geometry — they are **never used to train AI models**. Edits are
-for visualization and planning; WalkMyPlan does not check structural safety or building codes.
+WalkMyPlan does **not** wrap or resell a third-party API. Plans are created by the user and stored
+in the user's own account. Edits are for visualization and planning; WalkMyPlan does not check
+structural safety or building codes.
+
+You can manage your plans, control sharing and delete your projects at any time. Deleted projects
+remain recoverable for 30 days. WalkMyPlan processes uploaded content to provide and improve its
+services. For details about our data practices and your privacy choices, please refer to our
+[Privacy Policy](https://www.walkmyplan.com/privacy).
 
 ## Support
 
